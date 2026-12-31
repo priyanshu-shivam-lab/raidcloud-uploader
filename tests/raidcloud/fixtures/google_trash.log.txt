@@ -1,0 +1,25 @@
+2026-12-31 02:41:28 INF immich-go version:0.32.0,  commit:f7d19fce34acd4884ea2c02fc3025706a060afdf, date:2026-06-25T10:33:37Z
+2026-12-31 02:41:28 INF  Configuration file=none (using defaults)
+2026-12-31 02:41:28 INF Running environment: architecture=amd64 os=linux
+2026-12-31 02:41:28 INF Command: immich-go upload from-google-photos
+2026-12-31 02:41:28 INF Flags:
+2026-12-31 02:41:28 INF Arguments:
+2026-12-31 02:41:28 INF   "d/z/c.zip"
+2026-12-31 02:41:28 INF Connection to the server https://server
+2026-12-31 02:41:28 INF Server status: OK
+2026-12-31 02:41:28 INF Server information: version=v3.4.2
+2026-12-31 02:41:28 INF Connected, user: a@b.c, ID: u1
+2026-12-31 02:41:28 INF discovered image file=c:Takeout/Google Photos/Photos from 2020/k.jpg
+2026-12-31 02:41:28 INF discovered sidecar file=c:Takeout/Google Photos/Photos from 2020/k.jpg.supplemental-metadata.json type=asset metadata title=k.jpg date=2020-09-13 17:56:40
+2026-12-31 02:41:28 INF discovered image file=c:Takeout/Google Photos/Photos from 2020/t.jpg
+2026-12-31 02:41:28 INF discovered sidecar file=c:Takeout/Google Photos/Photos from 2020/t.jpg.supplemental-metadata.json type=asset metadata title=t.jpg date=2020-09-13 17:56:40
+2026-12-31 02:41:28 INF associated metadata file=c:Takeout/Google Photos/Photos from 2020/k.jpg json=k.jpg.supplemental-metadata.json matcher=matchNormal
+2026-12-31 02:41:28 INF associated metadata file=c:Takeout/Google Photos/Photos from 2020/t.jpg json=t.jpg.supplemental-metadata.json matcher=matchNormal
+2026-12-31 02:41:28 WRN discarded filtered file=c:Takeout/Google Photos/Photos from 2020/t.jpg reason=discarding trashed file
+2026-12-31 02:41:28 INF Assets on the server: 0
+2026-12-31 02:41:28 INF uploaded successfully file=c:Takeout/Google Photos/Photos from 2020/k.jpg
+2026-12-31 02:41:28 INF metadata updated file=c:Takeout/Google Photos/Photos from 2020/k.jpg
+2026-12-31 02:41:28 ERR Immich Job command sent resume=thumbnailGeneration err=SendJobCommand, PUT, https://server/api/jobs/thumbnailGeneration, 403 Forbidden
+Forbidden
+
+2026-12-31 02:41:29 ERR context canceled

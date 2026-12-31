@@ -1,0 +1,41 @@
+2026-12-31 02:41:29 INF immich-go version:0.32.0,  commit:f7d19fce34acd4884ea2c02fc3025706a060afdf, date:2026-06-25T10:33:37Z
+2026-12-31 02:41:29 INF  Configuration file=none (using defaults)
+2026-12-31 02:41:29 INF Running environment: architecture=amd64 os=linux
+2026-12-31 02:41:29 INF Command: immich-go upload from-folder
+2026-12-31 02:41:29 INF Flags:
+2026-12-31 02:41:29 INF Arguments:
+2026-12-31 02:41:29 INF   "d/f4"
+2026-12-31 02:41:29 INF Connection to the server https://server
+2026-12-31 02:41:29 INF Server status: OK
+2026-12-31 02:41:29 INF Server information: version=v3.4.2
+2026-12-31 02:41:29 INF Connected, user: a@b.c, ID: u1
+2026-12-31 02:41:29 INF discovered image file=f4:a.jpg
+2026-12-31 02:41:29 ERR locked: file does not exist
+2026-12-31 02:41:30 INF Assets on the server: 0
+2026-12-31 02:41:30 INF uploaded successfully file=f4:a.jpg
+2026-12-31 02:41:30 INF Immich Job command sent resume=thumbnailGeneration
+2026-12-31 02:41:30 INF Immich Job command sent resume=metadataExtraction
+2026-12-31 02:41:30 INF Immich Job command sent resume=videoConversion
+2026-12-31 02:41:30 INF Immich Job command sent resume=faceDetection
+2026-12-31 02:41:30 INF Immich Job command sent resume=smartSearch
+2026-12-31 02:41:30 INF 
+2026-12-31 02:41:30 INF Asset Tracking Report:
+2026-12-31 02:41:30 INF =====================
+2026-12-31 02:41:30 INF Total Assets:          1  (4 B)
+2026-12-31 02:41:30 INF   Processed:           1  (4 B)
+2026-12-31 02:41:30 INF   Discarded:           0  (0 B)
+2026-12-31 02:41:30 INF   Errors:              0  (0 B)
+2026-12-31 02:41:30 INF   Pending:             0  (0 B)
+2026-12-31 02:41:30 INF 
+2026-12-31 02:41:30 INF 
+2026-12-31 02:41:30 INF Event Report:
+2026-12-31 02:41:30 INF =============
+2026-12-31 02:41:30 INF 
+2026-12-31 02:41:30 INF Discovery (Assets):
+2026-12-31 02:41:30 INF   discovered image                   :       1  (4 B)
+2026-12-31 02:41:30 INF 
+2026-12-31 02:41:30 INF Discovery (Non-Assets):
+2026-12-31 02:41:30 INF 
+2026-12-31 02:41:30 INF Asset Lifecycle (PROCESSED):
+2026-12-31 02:41:30 INF   uploaded successfully              :       1  (4 B)
+2026-12-31 02:41:30 INF 

@@ -1,0 +1,61 @@
+2027-01-01 01:29:31 INF immich-go version:0.32.0,  commit:f7d19fce34acd4884ea2c02fc3025706a060afdf, date:2026-06-25T10:33:37Z
+2027-01-01 01:29:31 INF  Configuration file=none (using defaults)
+2027-01-01 01:29:31 INF Running environment: architecture=amd64 os=linux
+2027-01-01 01:29:31 INF Command: immich-go upload from-folder
+2027-01-01 01:29:31 INF Flags:
+2027-01-01 01:29:31 INF  --admin-api-key= origin=default
+2027-01-01 01:29:31 INF  --album-path-joiner= /  origin=default
+2027-01-01 01:29:31 INF  --api-key=**** origin=environment
+2027-01-01 01:29:31 INF  --api-trace=false origin=default
+2027-01-01 01:29:31 INF  --ban-file='@eaDir/', '@__thumb/', 'SYNOFILE_THUMB_*.*', 'Lightroom Catalog/', 'thumbnails/', '.DS_Store', '/._*', '.Spotlight-V100/', '.photostructure/', 'Recently Deleted/' origin=default
+2027-01-01 01:29:31 INF  --client-timeout=20m0s origin=default
+2027-01-01 01:29:31 INF  --concurrent-tasks=16 origin=default
+2027-01-01 01:29:31 INF  --config= origin=default
+2027-01-01 01:29:31 INF  --date-from-name=true origin=default
+2027-01-01 01:29:31 INF  --date-range=2020 origin=cli
+2027-01-01 01:29:31 INF  --device-uuid=test origin=default
+2027-01-01 01:29:31 INF  --dry-run=false origin=default
+2027-01-01 01:29:31 INF  --exclude-extensions= origin=default
+2027-01-01 01:29:31 INF  --folder-as-album=NONE origin=default
+2027-01-01 01:29:31 INF  --folder-as-tags=false origin=default
+2027-01-01 01:29:31 INF  --help=false origin=default
+2027-01-01 01:29:31 INF  --ignore-sidecar-files=false origin=default
+2027-01-01 01:29:31 INF  --include-extensions= origin=default
+2027-01-01 01:29:31 INF  --include-type= origin=default
+2027-01-01 01:29:31 INF  --into-album= origin=default
+2027-01-01 01:29:31 INF  --log-file=date.log origin=cli
+2027-01-01 01:29:31 INF  --log-level=INFO origin=default
+2027-01-01 01:29:31 INF  --log-type=text origin=default
+2027-01-01 01:29:31 INF  --manage-burst=NoStack origin=default
+2027-01-01 01:29:31 INF  --manage-epson-fastfoto=false origin=default
+2027-01-01 01:29:31 INF  --manage-heic-jpeg=NoStack origin=default
+2027-01-01 01:29:31 INF  --manage-raw-jpeg=NoStack origin=default
+2027-01-01 01:29:31 INF  --no-ui=true origin=cli
+2027-01-01 01:29:31 INF  --on-errors=50 origin=cli
+2027-01-01 01:29:31 INF  --overwrite=false origin=default
+2027-01-01 01:29:31 INF  --pause-immich-jobs=false origin=cli
+2027-01-01 01:29:31 INF  --recursive=true origin=default
+2027-01-01 01:29:31 INF  --save-config=false origin=default
+2027-01-01 01:29:31 INF  --server=http://127.0.0.1:22990 origin=cli
+2027-01-01 01:29:31 INF  --session-tag=false origin=default
+2027-01-01 01:29:31 INF  --skip-verify-ssl=false origin=default
+2027-01-01 01:29:31 INF  --tag=[] origin=default
+2027-01-01 01:29:31 INF  --time-zone= origin=default
+2027-01-01 01:29:31 INF Arguments:
+2027-01-01 01:29:31 INF   "date"
+2027-01-01 01:29:31 INF Connection to the server http://127.0.0.1:22990
+2027-01-01 01:29:31 INF Server status: OK
+2027-01-01 01:29:31 INF Server information: version=v3.4.2
+2027-01-01 01:29:31 INF Connected, user: u@example.com, ID: b45d3ac5-d66d-424f-b91c-91278db0358a
+2027-01-01 01:29:31 INF discovered image file=date:IMG_20190101_101010.jpg
+2027-01-01 01:29:31 INF discovered image file=date:IMG_20200101_101010.jpg
+2027-01-01 01:29:31 WRN Asset already tracked file=date:IMG_20190101_101010.jpg code=discarded filtered
+2027-01-01 01:29:31 WRN discarded filtered file=date:IMG_20190101_101010.jpg reason=asset outside date range
+2027-01-01 01:29:31 INF Assets on the server: 8
+2027-01-01 01:29:31 INF got album from the server album=Album 1c6a7362 assets=6
+2027-01-01 01:29:31 INF uploaded successfully file=date:IMG_20200101_101010.jpg
+2027-01-01 01:29:31 INF metadata updated file=date:IMG_20200101_101010.jpg
+2027-01-01 01:29:31 ERR Immich Job command sent resume=thumbnailGeneration err=SendJobCommand, PUT, http://127.0.0.1:22990/api/jobs/thumbnailGeneration, 403 Forbidden
+Forbidden
+correlationId: i1tm0vgo
+

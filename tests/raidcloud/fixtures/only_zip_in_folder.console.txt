@@ -1,0 +1,18 @@
+Asset Tracking Report:
+=====================
+Total Assets:          0  (0 B)
+  Processed:           0  (0 B)
+  Discarded:           0  (0 B)
+  Errors:              0  (0 B)
+  Pending:             0  (0 B)
+
+
+Event Report:
+=============
+
+Discovery (Assets):
+
+Discovery (Non-Assets):
+  discovered unknown file            :       1  (-)
+
+Error: context canceled

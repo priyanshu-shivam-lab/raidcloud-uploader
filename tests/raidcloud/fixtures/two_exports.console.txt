@@ -1,0 +1,31 @@
+Asset Tracking Report:
+=====================
+Total Assets:          2  (28 B)
+  Processed:           1  (7 B)
+  Discarded:           0  (0 B)
+  Errors:              0  (0 B)
+  Pending:             1  (21 B)
+
+⚠️  WARNING: 1 assets did not reach a final state!
+
+
+Event Report:
+=============
+
+Discovery (Assets):
+  discovered image                   :       2  (28 B)
+
+Discovery (Non-Assets):
+  discovered sidecar                 :       2  (362 B)
+
+Asset Lifecycle (PROCESSED):
+  uploaded successfully              :       1  (7 B)
+  metadata updated                   :       1
+
+Asset Lifecycle (DISCARDED):
+  discarded local duplicate          :       1  (21 B)
+
+Processing Events:
+  associated metadata                :       1
+
+Error: context canceled

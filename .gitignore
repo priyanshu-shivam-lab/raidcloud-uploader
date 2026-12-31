@@ -1,0 +1,54 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Rust extension build artifacts
+target/
+crates/*/target/
+**/*.so
+**/*.pyd
+
+# Virtual environments
+.venv
+immich-go/*
+apper.py
+
+# Testing
+.pytest_cache/
+.coverage
+.coverage.*
+
+# Nuitka and Packaging artifacts
+*.build/
+*.dist/
+*.bin
+*.exe
+*.app/
+*.dmg
+*.AppImage
+AppDir/
+
+# Personal documentation
+GitReadme.md
+immich_go_gui_config.toml
+TODO.md
+Refinement*
+
+# Editor & IDE states
+.kilo/
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+!.vscode/launch.json
+
+# Generated LLM review bundles (regenerate on demand)
+immichgo_modules_bundle.txt
+immichgo_website_bundle.txt
+
+# MkDocs build output & Cache
+site/
+.cache/

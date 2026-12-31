@@ -1,0 +1,50 @@
+2026-12-31 02:10:14 INF immich-go version:0.32.0,  commit:f7d19fce34acd4884ea2c02fc3025706a060afdf, date:2026-06-25T10:33:37Z
+2026-12-31 02:10:14 INF  Configuration file=none (using defaults)
+2026-12-31 02:10:14 INF Running environment: architecture=amd64 os=linux
+2026-12-31 02:10:14 INF Command: immich-go upload from-folder
+2026-12-31 02:10:14 INF Flags:
+2026-12-31 02:10:14 INF  --admin-api-key= origin=default
+2026-12-31 02:10:14 INF  --album-path-joiner= /  origin=default
+2026-12-31 02:10:14 INF  --api-key=*************************************xxxx origin=cli
+2026-12-31 02:10:14 INF  --api-trace=false origin=default
+2026-12-31 02:10:14 INF  --ban-file='@eaDir/', '@__thumb/', 'SYNOFILE_THUMB_*.*', 'Lightroom Catalog/', 'thumbnails/', '.DS_Store', '/._*', '.Spotlight-V100/', '.photostructure/', 'Recently Deleted/' origin=default
+2026-12-31 02:10:14 INF  --client-timeout=12h0m0s origin=cli
+2026-12-31 02:10:14 INF  --concurrent-tasks=4 origin=cli
+2026-12-31 02:10:14 INF  --config= origin=default
+2026-12-31 02:10:14 INF  --date-from-name=true origin=default
+2026-12-31 02:10:14 INF  --date-range=unset origin=default
+2026-12-31 02:10:14 INF  --device-uuid=computer origin=default
+2026-12-31 02:10:14 INF  --dry-run=false origin=default
+2026-12-31 02:10:14 INF  --exclude-extensions= origin=default
+2026-12-31 02:10:14 INF  --folder-as-album=NONE origin=default
+2026-12-31 02:10:14 INF  --folder-as-tags=false origin=default
+2026-12-31 02:10:14 INF  --help=false origin=default
+2026-12-31 02:10:14 INF  --ignore-sidecar-files=false origin=default
+2026-12-31 02:10:14 INF  --include-extensions= origin=default
+2026-12-31 02:10:14 INF  --include-type= origin=default
+2026-12-31 02:10:14 INF  --into-album= origin=default
+2026-12-31 02:10:14 INF  --log-file=/logs/l.log origin=cli
+2026-12-31 02:10:14 INF  --log-level=INFO origin=default
+2026-12-31 02:10:14 INF  --log-type=text origin=default
+2026-12-31 02:10:14 INF  --manage-burst=NoStack origin=default
+2026-12-31 02:10:14 INF  --manage-epson-fastfoto=false origin=default
+2026-12-31 02:10:14 INF  --manage-heic-jpeg=NoStack origin=default
+2026-12-31 02:10:14 INF  --manage-raw-jpeg=NoStack origin=default
+2026-12-31 02:10:14 INF  --no-ui=true origin=cli
+2026-12-31 02:10:14 INF  --on-errors=50 origin=cli
+2026-12-31 02:10:14 INF  --overwrite=false origin=default
+2026-12-31 02:10:14 INF  --pause-immich-jobs=false origin=cli
+2026-12-31 02:10:14 INF  --recursive=true origin=default
+2026-12-31 02:10:14 INF  --save-config=false origin=default
+2026-12-31 02:10:14 INF  --server=https://server origin=cli
+2026-12-31 02:10:14 INF  --session-tag=false origin=default
+2026-12-31 02:10:14 INF  --skip-verify-ssl=false origin=default
+2026-12-31 02:10:14 INF  --tag=[] origin=default
+2026-12-31 02:10:14 INF  --time-zone= origin=default
+2026-12-31 02:10:14 INF Arguments:
+2026-12-31 02:10:14 INF   "/photos"
+2026-12-31 02:10:14 INF Connection to the server https://server
+2026-12-31 02:10:14 ERR error while calling the immich's ping API at this address: https://server/api/server/ping:
+PingServer, GET, https://server/api/server/ping
+Get "https://server/api/server/ping": dial tcp 127.0.0.1:1: connect: connection refused
+

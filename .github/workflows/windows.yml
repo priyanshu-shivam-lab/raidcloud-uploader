@@ -1,0 +1,89 @@
+name: RaidCloud Uploader for Windows
+
+on:
+  workflow_dispatch:
+  push:
+    branches: ["main"]
+    paths-ignore: ["**.md"]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    runs-on: windows-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: crates/alacritty_pty
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+      - run: uv sync --locked --dev
+      - run: uv run --no-sync pytest -n auto --dist loadscope
+
+  build:
+    runs-on: windows-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: crates/alacritty_pty
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+      - run: uv sync --locked --dev
+      - uses: actions/cache@v6
+        with:
+          path: ~/AppData/Local/Nuitka/Nuitka
+          key: raidcloud-nuitka-${{ hashFiles('uv.lock') }}-${{ github.run_id }}
+          restore-keys: raidcloud-nuitka-
+
+      - name: Build
+        run: uv run --no-sync python -m nuitka --output-filename=RaidCloud-Uploader.exe --file-version=0.2.0.0 --product-version=0.2.0.0 raidcloud_app.py
+
+      - name: Zip
+        shell: pwsh
+        run: |
+          Copy-Item LICENSE, NOTICE.md raidcloud_app.dist/
+          Rename-Item raidcloud_app.dist RaidCloud-Uploader-TEST
+          Compress-Archive RaidCloud-Uploader-TEST RaidCloud-Uploader-TEST-Windows.zip
+          (Get-FileHash RaidCloud-Uploader-TEST-Windows.zip).Hash
+
+      # From the zip, as a customer gets it, with the real immich-go.
+      - name: Upload twice with the built app
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = "Stop"
+          Expand-Archive RaidCloud-Uploader-TEST-Windows.zip "$env:RUNNER_TEMP/unzipped"
+          uv run --no-sync python tests/raidcloud/make_takeout.py "$env:RUNNER_TEMP/files/takeout-20261231T100000Z-001.zip"
+          $server = Start-Process (Resolve-Path .venv/Scripts/python.exe) "tests/raidcloud/fake_immich.py 22830" -PassThru -NoNewWindow
+          Start-Sleep 3
+          $env:RAIDCLOUD_UPLOADER_SERVER = "http://127.0.0.1:22830"
+          $app = Start-Process "$env:RUNNER_TEMP/unzipped/RaidCloud-Uploader-TEST/RaidCloud-Uploader.exe" "--self-test $env:RUNNER_TEMP/files $env:RUNNER_TEMP/report" -PassThru
+          if (-not $app.WaitForExit(400000)) { $app.Kill(); Write-Host "the app did not end" }
+          Stop-Process $server.Id
+          $report = Get-Content "$env:RUNNER_TEMP/report/report.txt" -Raw -Encoding utf8
+          Write-Host $report
+          if ($app.ExitCode -ne 0) { throw "the self-test failed: $($app.ExitCode)" }
+          if ($report -notmatch "key kept by the system: True") { throw "the key was not kept in Windows' password store" }
+
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: self-test
+          path: ${{ runner.temp }}/report
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: RaidCloud-Uploader-TEST-Windows
+          path: RaidCloud-Uploader-TEST-Windows.zip

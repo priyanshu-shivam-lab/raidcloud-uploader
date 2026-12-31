@@ -1,0 +1,26 @@
+2026-12-31 02:41:27 INF immich-go version:0.32.0,  commit:f7d19fce34acd4884ea2c02fc3025706a060afdf, date:2026-06-25T10:33:37Z
+2026-12-31 02:41:27 INF  Configuration file=none (using defaults)
+2026-12-31 02:41:27 INF Running environment: architecture=amd64 os=linux
+2026-12-31 02:41:27 INF Command: immich-go upload from-google-photos
+2026-12-31 02:41:27 INF Flags:
+2026-12-31 02:41:27 INF Arguments:
+2026-12-31 02:41:27 INF   "d/z/takeout-20260101T000000Z-1-001.zip"
+2026-12-31 02:41:27 INF   "d/z/takeout-20260202T000000Z-1-001.zip"
+2026-12-31 02:41:27 INF Connection to the server https://server
+2026-12-31 02:41:27 INF Server status: OK
+2026-12-31 02:41:27 INF Server information: version=v3.4.2
+2026-12-31 02:41:27 INF Connected, user: a@b.c, ID: u1
+2026-12-31 02:41:27 INF discovered image file=takeout-20260101T000000Z-1-001:Takeout/Google Photos/Photos from 2020/IMG_0001.jpg
+2026-12-31 02:41:27 INF discovered sidecar file=takeout-20260101T000000Z-1-001:Takeout/Google Photos/Photos from 2020/IMG_0001.jpg.supplemental-metadata.json type=asset metadata title=IMG_0001.jpg date=2020-09-13 17:56:40
+2026-12-31 02:41:27 INF discovered image file=takeout-20260202T000000Z-1-001:Takeout/Google Photos/Photos from 2020/IMG_0001.jpg
+2026-12-31 02:41:27 WRN Asset already tracked file=takeout-20260202T000000Z-1-001:Takeout/Google Photos/Photos from 2020/IMG_0001.jpg code=discarded local duplicate
+2026-12-31 02:41:27 WRN discarded local duplicate file=takeout-20260202T000000Z-1-001:Takeout/Google Photos/Photos from 2020/IMG_0001.jpg reason=duplicated in the directory
+2026-12-31 02:41:27 INF discovered sidecar file=takeout-20260202T000000Z-1-001:Takeout/Google Photos/Photos from 2020/IMG_0001.jpg.supplemental-metadata.json type=asset metadata title=IMG_0001.jpg date=2020-09-13 17:56:40
+2026-12-31 02:41:27 INF associated metadata file=takeout-20260101T000000Z-1-001:Takeout/Google Photos/Photos from 2020/IMG_0001.jpg json=IMG_0001.jpg.supplemental-metadata.json matcher=matchNormal
+2026-12-31 02:41:27 INF Assets on the server: 0
+2026-12-31 02:41:27 INF uploaded successfully file=takeout-20260101T000000Z-1-001:Takeout/Google Photos/Photos from 2020/IMG_0001.jpg
+2026-12-31 02:41:27 INF metadata updated file=takeout-20260101T000000Z-1-001:Takeout/Google Photos/Photos from 2020/IMG_0001.jpg
+2026-12-31 02:41:27 ERR Immich Job command sent resume=thumbnailGeneration err=SendJobCommand, PUT, https://server/api/jobs/thumbnailGeneration, 403 Forbidden
+Forbidden
+
+2026-12-31 02:41:28 ERR context canceled

@@ -1,0 +1,100 @@
+2026-12-30 21:02:36 INF immich-go version:0.32.0,  commit:f7d19fce34acd4884ea2c02fc3025706a060afdf, date:2026-06-25T10:33:37Z
+2026-12-30 21:02:36 INF  Configuration file=none (using defaults)
+2026-12-30 21:02:36 INF Running environment: architecture=amd64 os=linux
+2026-12-30 21:02:36 INF Command: immich-go upload from-google-photos
+2026-12-30 21:02:36 INF Flags:
+2026-12-30 21:02:36 INF  --admin-api-key= origin=default
+2026-12-30 21:02:36 INF  --api-key=*************************************xxxx origin=environment
+2026-12-30 21:02:36 INF  --api-trace=false origin=default
+2026-12-30 21:02:36 INF  --ban-file='@eaDir/', '@__thumb/', 'SYNOFILE_THUMB_*.*', 'Lightroom Catalog/', 'thumbnails/', '.DS_Store', '/._*', '.Spotlight-V100/', '.photostructure/', 'Recently Deleted/' origin=default
+2026-12-30 21:02:36 INF  --client-timeout=12h0m0s origin=cli
+2026-12-30 21:02:36 INF  --concurrent-tasks=4 origin=cli
+2026-12-30 21:02:36 INF  --config= origin=default
+2026-12-30 21:02:36 INF  --date-range=unset origin=default
+2026-12-30 21:02:36 INF  --device-uuid=computer origin=default
+2026-12-30 21:02:36 INF  --dry-run=false origin=default
+2026-12-30 21:02:36 INF  --exclude-extensions= origin=default
+2026-12-30 21:02:36 INF  --from-album-name= origin=default
+2026-12-30 21:02:36 INF  --help=false origin=default
+2026-12-30 21:02:36 INF  --include-archived=true origin=default
+2026-12-30 21:02:36 INF  --include-extensions= origin=default
+2026-12-30 21:02:36 INF  --include-partner=true origin=default
+2026-12-30 21:02:36 INF  --include-trashed=false origin=default
+2026-12-30 21:02:36 INF  --include-type= origin=default
+2026-12-30 21:02:36 INF  --include-unmatched=true origin=cli
+2026-12-30 21:02:36 INF  --include-untitled-albums=false origin=default
+2026-12-30 21:02:36 INF  --log-file=/logs/upload-20261230-210236.log origin=cli
+2026-12-30 21:02:36 INF  --log-level=INFO origin=default
+2026-12-30 21:02:36 INF  --log-type=text origin=default
+2026-12-30 21:02:36 INF  --manage-burst=NoStack origin=default
+2026-12-30 21:02:36 INF  --manage-epson-fastfoto=false origin=default
+2026-12-30 21:02:36 INF  --manage-heic-jpeg=NoStack origin=default
+2026-12-30 21:02:36 INF  --manage-raw-jpeg=NoStack origin=default
+2026-12-30 21:02:36 INF  --no-ui=false origin=default
+2026-12-30 21:02:36 INF  --on-errors=50 origin=cli
+2026-12-30 21:02:36 INF  --overwrite=false origin=default
+2026-12-30 21:02:36 INF  --partner-shared-album= origin=default
+2026-12-30 21:02:36 INF  --pause-immich-jobs=false origin=cli
+2026-12-30 21:02:36 INF  --people-tag=true origin=default
+2026-12-30 21:02:36 INF  --save-config=false origin=default
+2026-12-30 21:02:36 INF  --server=https://server origin=cli
+2026-12-30 21:02:36 INF  --session-tag=false origin=default
+2026-12-30 21:02:36 INF  --skip-verify-ssl=false origin=default
+2026-12-30 21:02:36 INF  --sync-albums=true origin=default
+2026-12-30 21:02:36 INF  --tag=[] origin=default
+2026-12-30 21:02:36 INF  --takeout-tag=false origin=cli
+2026-12-30 21:02:36 INF  --time-zone= origin=default
+2026-12-30 21:02:36 INF Arguments:
+2026-12-30 21:02:36 INF   "/files/takeout-20260101T000000Z-1-001.zip"
+2026-12-30 21:02:36 INF   "/files/takeout-20260101T000000Z-1-002.zip"
+2026-12-30 21:02:36 INF Connection to the server https://server
+2026-12-30 21:02:36 INF Server status: OK
+2026-12-30 21:02:36 INF Server information: version=v3.4.2
+2026-12-30 21:02:36 INF Connected, user: user@example.com, ID: 32b3335d-fbd8-4c13-aef7-23e7f3c5adee
+2026-12-30 21:02:36 INF discovered image file=takeout-20260101T000000Z-1-001:Takeout/Google Photos/Goa trip/anim.gif
+2026-12-30 21:02:36 INF discovered video file=takeout-20260101T000000Z-1-001:Takeout/Google Photos/Goa trip/clip.mp4
+2026-12-30 21:02:36 INF discovered sidecar file=takeout-20260101T000000Z-1-001:Takeout/Google Photos/Goa trip/live.heic.supplemental-metadata.json type=asset metadata title=live.heic date=2020-09-17 12:26:40
+2026-12-30 21:02:36 INF discovered sidecar file=takeout-20260101T000000Z-1-001:Takeout/Google Photos/Goa trip/metadata.json type=album metadata title=Goa trip
+2026-12-30 21:02:36 INF discovered sidecar file=takeout-20260101T000000Z-1-001:Takeout/Google Photos/Goa trip/photo.heic.supplemental-metadata.json type=asset metadata title=photo.heic date=2020-09-15 12:26:40
+2026-12-30 21:02:36 INF discovered sidecar file=takeout-20260101T000000Z-1-001:Takeout/Google Photos/Goa trip/photo.jpg.supplemental-metadata.json type=asset metadata title=photo.jpg date=2020-09-13 12:26:40
+2026-12-30 21:02:36 INF discovered image file=takeout-20260101T000000Z-1-001:Takeout/Google Photos/Goa trip/photo.png
+2026-12-30 21:02:36 INF discovered sidecar file=takeout-20260101T000000Z-1-001:Takeout/Google Photos/Goa trip/still.webp.supplemental-metadata.json type=asset metadata title=still.webp date=2020-09-19 12:26:40
+2026-12-30 21:02:36 INF discovered image file=takeout-20260101T000000Z-1-001:Takeout/Google Photos/Photos from 2020/plain.jpg
+2026-12-30 21:02:36 INF discovered sidecar file=takeout-20260101T000000Z-1-002:Takeout/Google Photos/Goa trip/anim.gif.supplemental-metadata.json type=asset metadata title=anim.gif date=2020-09-18 12:26:40
+2026-12-30 21:02:36 INF discovered sidecar file=takeout-20260101T000000Z-1-002:Takeout/Google Photos/Goa trip/clip.mp4.supplemental-metadata.json type=asset metadata title=clip.mp4 date=2020-09-16 12:26:40
+2026-12-30 21:02:36 INF discovered image file=takeout-20260101T000000Z-1-002:Takeout/Google Photos/Goa trip/live.heic
+2026-12-30 21:02:36 INF discovered image file=takeout-20260101T000000Z-1-002:Takeout/Google Photos/Goa trip/photo.heic
+2026-12-30 21:02:36 INF discovered image file=takeout-20260101T000000Z-1-002:Takeout/Google Photos/Goa trip/photo.jpg
+2026-12-30 21:02:36 INF discovered sidecar file=takeout-20260101T000000Z-1-002:Takeout/Google Photos/Goa trip/photo.png.supplemental-metadata.json type=asset metadata title=photo.png date=2020-09-14 12:26:40
+2026-12-30 21:02:36 INF discovered image file=takeout-20260101T000000Z-1-002:Takeout/Google Photos/Goa trip/still.webp
+2026-12-30 21:02:36 INF associated metadata file=takeout-20260101T000000Z-1-001:Takeout/Google Photos/Goa trip/anim.gif json=anim.gif.supplemental-metadata.json matcher=matchNormal
+2026-12-30 21:02:36 INF associated metadata file=takeout-20260101T000000Z-1-001:Takeout/Google Photos/Goa trip/clip.mp4 json=clip.mp4.supplemental-metadata.json matcher=matchNormal
+2026-12-30 21:02:36 INF associated metadata file=takeout-20260101T000000Z-1-002:Takeout/Google Photos/Goa trip/live.heic json=live.heic.supplemental-metadata.json matcher=matchNormal
+2026-12-30 21:02:36 INF associated metadata file=takeout-20260101T000000Z-1-002:Takeout/Google Photos/Goa trip/photo.heic json=photo.heic.supplemental-metadata.json matcher=matchNormal
+2026-12-30 21:02:36 INF associated metadata file=takeout-20260101T000000Z-1-002:Takeout/Google Photos/Goa trip/photo.jpg json=photo.jpg.supplemental-metadata.json matcher=matchNormal
+2026-12-30 21:02:36 INF associated metadata file=takeout-20260101T000000Z-1-001:Takeout/Google Photos/Goa trip/photo.png json=photo.png.supplemental-metadata.json matcher=matchNormal
+2026-12-30 21:02:36 INF associated metadata file=takeout-20260101T000000Z-1-002:Takeout/Google Photos/Goa trip/still.webp json=still.webp.supplemental-metadata.json matcher=matchNormal
+2026-12-30 21:02:36 WRN missing metadata file=takeout-20260101T000000Z-1-001:Takeout/Google Photos/Photos from 2020/plain.jpg
+2026-12-30 21:02:36 INF Assets on the server: 8
+2026-12-30 21:02:36 INF got album from the server album=Goa trip assets=7
+2026-12-30 21:02:36 INF server has duplicate file=takeout-20260101T000000Z-1-001:Takeout/Google Photos/Goa trip/anim.gif
+2026-12-30 21:02:36 INF metadata updated file=takeout-20260101T000000Z-1-001:Takeout/Google Photos/Goa trip/anim.gif
+2026-12-30 21:02:36 INF server has duplicate file=takeout-20260101T000000Z-1-002:Takeout/Google Photos/Goa trip/live.heic
+2026-12-30 21:02:36 INF metadata updated file=takeout-20260101T000000Z-1-002:Takeout/Google Photos/Goa trip/live.heic
+2026-12-30 21:02:36 INF server has duplicate file=takeout-20260101T000000Z-1-001:Takeout/Google Photos/Goa trip/photo.png
+2026-12-30 21:02:36 INF metadata updated file=takeout-20260101T000000Z-1-001:Takeout/Google Photos/Goa trip/photo.png
+2026-12-30 21:02:36 INF server has duplicate file=takeout-20260101T000000Z-1-002:Takeout/Google Photos/Goa trip/photo.heic
+2026-12-30 21:02:36 INF metadata updated file=takeout-20260101T000000Z-1-002:Takeout/Google Photos/Goa trip/photo.heic
+2026-12-30 21:02:36 INF server has duplicate file=takeout-20260101T000000Z-1-002:Takeout/Google Photos/Goa trip/photo.jpg
+2026-12-30 21:02:36 INF server has duplicate file=takeout-20260101T000000Z-1-002:Takeout/Google Photos/Goa trip/still.webp
+2026-12-30 21:02:36 INF metadata updated file=takeout-20260101T000000Z-1-002:Takeout/Google Photos/Goa trip/still.webp
+2026-12-30 21:02:36 INF metadata updated file=takeout-20260101T000000Z-1-002:Takeout/Google Photos/Goa trip/photo.jpg
+2026-12-30 21:02:36 INF server has duplicate file=takeout-20260101T000000Z-1-001:Takeout/Google Photos/Goa trip/clip.mp4
+2026-12-30 21:02:36 INF server has duplicate file=takeout-20260101T000000Z-1-001:Takeout/Google Photos/Photos from 2020/plain.jpg
+2026-12-30 21:02:36 INF metadata updated file=takeout-20260101T000000Z-1-001:Takeout/Google Photos/Photos from 2020/plain.jpg
+2026-12-30 21:02:36 INF metadata updated file=takeout-20260101T000000Z-1-001:Takeout/Google Photos/Goa trip/clip.mp4
+2026-12-30 21:02:36 ERR Immich Job command sent resume=thumbnailGeneration err=SendJobCommand, PUT, https://server/api/jobs/thumbnailGeneration, 403 Forbidden
+Forbidden
+correlationId: o4egvarb
+
+2026-12-30 21:02:36 ERR context canceled

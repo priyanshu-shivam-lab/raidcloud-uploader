@@ -1,0 +1,21 @@
+2026-12-31 02:41:26 INF immich-go version:0.32.0,  commit:f7d19fce34acd4884ea2c02fc3025706a060afdf, date:2026-06-25T10:33:37Z
+2026-12-31 02:41:26 INF  Configuration file=none (using defaults)
+2026-12-31 02:41:26 INF Running environment: architecture=amd64 os=linux
+2026-12-31 02:41:26 INF Command: immich-go upload from-folder
+2026-12-31 02:41:26 INF Flags:
+2026-12-31 02:41:26 INF Arguments:
+2026-12-31 02:41:26 INF   "d/f1"
+2026-12-31 02:41:26 INF Connection to the server https://server
+2026-12-31 02:41:26 INF Server status: OK
+2026-12-31 02:41:26 INF Server information: version=v3.4.2
+2026-12-31 02:41:26 INF Connected, user: a@b.c, ID: u1
+2026-12-31 02:41:26 WRN discovered unknown file file=f1:IMG.nrw reason=useless file
+2026-12-31 02:41:26 INF discovered image file=f1:a.jpg
+2026-12-31 02:41:26 WRN discovered unknown file file=f1:clip.xyz reason=useless file
+2026-12-31 02:41:26 WRN discovered unknown file file=f1:holiday.zip reason=useless file
+2026-12-31 02:41:26 INF Assets on the server: 0
+2026-12-31 02:41:26 INF uploaded successfully file=f1:a.jpg
+2026-12-31 02:41:26 ERR Immich Job command sent resume=thumbnailGeneration err=SendJobCommand, PUT, https://server/api/jobs/thumbnailGeneration, 403 Forbidden
+Forbidden
+
+2026-12-31 02:41:27 ERR context canceled

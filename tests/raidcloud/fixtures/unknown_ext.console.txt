@@ -1,0 +1,22 @@
+Asset Tracking Report:
+=====================
+Total Assets:          1  (4 B)
+  Processed:           1  (4 B)
+  Discarded:           0  (0 B)
+  Errors:              0  (0 B)
+  Pending:             0  (0 B)
+
+
+Event Report:
+=============
+
+Discovery (Assets):
+  discovered image                   :       1  (4 B)
+
+Discovery (Non-Assets):
+  discovered unknown file            :       3  (-)
+
+Asset Lifecycle (PROCESSED):
+  uploaded successfully              :       1  (4 B)
+
+Error: context canceled

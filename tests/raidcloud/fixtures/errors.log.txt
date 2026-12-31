@@ -1,0 +1,61 @@
+2026-12-31 02:09:59 INF immich-go version:0.32.0,  commit:f7d19fce34acd4884ea2c02fc3025706a060afdf, date:2026-06-25T10:33:37Z
+2026-12-31 02:09:59 INF  Configuration file=none (using defaults)
+2026-12-31 02:09:59 INF Running environment: architecture=amd64 os=linux
+2026-12-31 02:09:59 INF Command: immich-go upload from-folder
+2026-12-31 02:09:59 INF Flags:
+2026-12-31 02:09:59 INF  --admin-api-key= origin=default
+2026-12-31 02:09:59 INF  --album-path-joiner= /  origin=default
+2026-12-31 02:09:59 INF  --api-key=************************************xxxx origin=cli
+2026-12-31 02:09:59 INF  --api-trace=false origin=default
+2026-12-31 02:09:59 INF  --ban-file='@eaDir/', '@__thumb/', 'SYNOFILE_THUMB_*.*', 'Lightroom Catalog/', 'thumbnails/', '.DS_Store', '/._*', '.Spotlight-V100/', '.photostructure/', 'Recently Deleted/' origin=default
+2026-12-31 02:09:59 INF  --client-timeout=12h0m0s origin=cli
+2026-12-31 02:09:59 INF  --concurrent-tasks=4 origin=cli
+2026-12-31 02:09:59 INF  --config= origin=default
+2026-12-31 02:09:59 INF  --date-from-name=true origin=default
+2026-12-31 02:09:59 INF  --date-range=unset origin=default
+2026-12-31 02:09:59 INF  --device-uuid=computer origin=default
+2026-12-31 02:09:59 INF  --dry-run=false origin=default
+2026-12-31 02:09:59 INF  --exclude-extensions= origin=default
+2026-12-31 02:09:59 INF  --folder-as-album=NONE origin=default
+2026-12-31 02:09:59 INF  --folder-as-tags=false origin=default
+2026-12-31 02:09:59 INF  --help=false origin=default
+2026-12-31 02:09:59 INF  --ignore-sidecar-files=false origin=default
+2026-12-31 02:09:59 INF  --include-extensions= origin=default
+2026-12-31 02:09:59 INF  --include-type= origin=default
+2026-12-31 02:09:59 INF  --into-album= origin=default
+2026-12-31 02:09:59 INF  --log-file=/logs/l.log origin=cli
+2026-12-31 02:09:59 INF  --log-level=INFO origin=default
+2026-12-31 02:09:59 INF  --log-type=text origin=default
+2026-12-31 02:09:59 INF  --manage-burst=NoStack origin=default
+2026-12-31 02:09:59 INF  --manage-epson-fastfoto=false origin=default
+2026-12-31 02:09:59 INF  --manage-heic-jpeg=NoStack origin=default
+2026-12-31 02:09:59 INF  --manage-raw-jpeg=NoStack origin=default
+2026-12-31 02:09:59 INF  --no-ui=true origin=cli
+2026-12-31 02:09:59 INF  --on-errors=50 origin=cli
+2026-12-31 02:09:59 INF  --overwrite=false origin=default
+2026-12-31 02:09:59 INF  --pause-immich-jobs=false origin=cli
+2026-12-31 02:09:59 INF  --recursive=true origin=default
+2026-12-31 02:09:59 INF  --save-config=false origin=default
+2026-12-31 02:09:59 INF  --server=https://server origin=cli
+2026-12-31 02:09:59 INF  --session-tag=false origin=default
+2026-12-31 02:09:59 INF  --skip-verify-ssl=false origin=default
+2026-12-31 02:09:59 INF  --tag=[] origin=default
+2026-12-31 02:09:59 INF  --time-zone= origin=default
+2026-12-31 02:09:59 INF Arguments:
+2026-12-31 02:09:59 INF   "/photos"
+2026-12-31 02:09:59 INF Connection to the server https://server
+2026-12-31 02:09:59 INF Server status: OK
+2026-12-31 02:09:59 INF Server information: version=v3.4.2
+2026-12-31 02:09:59 INF Connected, user: user@example.com, ID: cdf79356-806e-4e6b-bb92-b69c9603f598
+2026-12-31 02:09:59 INF discovered image file=photos:broken.jpg
+2026-12-31 02:09:59 INF discovered image file=photos:photo.jpg
+2026-12-31 02:09:59 INF Assets on the server: 0
+2026-12-31 02:09:59 ERR server error file=photos:broken.jpg error=AssetUpload, POST, https://server/api/assets, 502 Bad Gateway
+
+2026-12-31 02:09:59 INF uploaded successfully file=photos:photo.jpg
+2026-12-31 02:09:59 ERR Immich Job command sent resume=thumbnailGeneration err=SendJobCommand, PUT, https://server/api/jobs/thumbnailGeneration, 403 Forbidden
+Forbidden
+correlationId: 89da2flf
+
+2026-12-31 02:09:59 ERR Some errors have occurred. Look at the log file for details
+

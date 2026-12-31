@@ -1,0 +1,29 @@
+2026-12-31 02:41:29 INF immich-go version:0.32.0,  commit:f7d19fce34acd4884ea2c02fc3025706a060afdf, date:2026-06-25T10:33:37Z
+2026-12-31 02:41:29 INF  Configuration file=none (using defaults)
+2026-12-31 02:41:29 INF Running environment: architecture=amd64 os=linux
+2026-12-31 02:41:29 INF Command: immich-go upload from-google-photos
+2026-12-31 02:41:29 INF Flags:
+2026-12-31 02:41:29 INF Arguments:
+2026-12-31 02:41:29 INF   "d/z/bad.zip"
+2026-12-31 02:41:29 INF Connection to the server https://server
+2026-12-31 02:41:29 INF Server status: OK
+2026-12-31 02:41:29 INF Server information: version=v3.4.2
+2026-12-31 02:41:29 INF Connected, user: a@b.c, ID: u1
+2026-12-31 02:41:29 INF discovered image file=bad:Takeout/Google Photos/Photos from 2020/0.jpg
+2026-12-31 02:41:29 INF discovered sidecar file=bad:Takeout/Google Photos/Photos from 2020/0.jpg.supplemental-metadata.json type=asset metadata title=0.jpg date=2020-09-13 17:56:40
+2026-12-31 02:41:29 INF discovered image file=bad:Takeout/Google Photos/Photos from 2020/1.jpg
+2026-12-31 02:41:29 INF discovered sidecar file=bad:Takeout/Google Photos/Photos from 2020/1.jpg.supplemental-metadata.json type=asset metadata title=1.jpg date=2020-09-13 17:56:40
+2026-12-31 02:41:29 INF discovered image file=bad:Takeout/Google Photos/Photos from 2020/2.jpg
+2026-12-31 02:41:29 INF discovered sidecar file=bad:Takeout/Google Photos/Photos from 2020/2.jpg.supplemental-metadata.json type=asset metadata title=2.jpg date=2020-09-13 17:56:40
+2026-12-31 02:41:29 INF associated metadata file=bad:Takeout/Google Photos/Photos from 2020/0.jpg json=0.jpg.supplemental-metadata.json matcher=matchNormal
+2026-12-31 02:41:29 INF associated metadata file=bad:Takeout/Google Photos/Photos from 2020/1.jpg json=1.jpg.supplemental-metadata.json matcher=matchNormal
+2026-12-31 02:41:29 INF associated metadata file=bad:Takeout/Google Photos/Photos from 2020/2.jpg json=2.jpg.supplemental-metadata.json matcher=matchNormal
+2026-12-31 02:41:29 INF Assets on the server: 0
+2026-12-31 02:41:29 INF uploaded successfully file=bad:Takeout/Google Photos/Photos from 2020/2.jpg
+2026-12-31 02:41:29 INF uploaded successfully file=bad:Takeout/Google Photos/Photos from 2020/0.jpg
+2026-12-31 02:41:29 INF metadata updated file=bad:Takeout/Google Photos/Photos from 2020/0.jpg
+2026-12-31 02:41:29 INF metadata updated file=bad:Takeout/Google Photos/Photos from 2020/2.jpg
+2026-12-31 02:41:29 ERR Immich Job command sent resume=thumbnailGeneration err=SendJobCommand, PUT, https://server/api/jobs/thumbnailGeneration, 403 Forbidden
+Forbidden
+
+2026-12-31 02:41:29 ERR context canceled

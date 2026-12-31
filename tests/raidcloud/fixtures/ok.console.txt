@@ -1,0 +1,28 @@
+. _ _  _ _ . _|_     _  _ 
+|| | || | ||(_| | ─ (_)(_)
+            v 0.32.0 _)   
+
+Log file: /logs/l.log
+Immich read 100%, Assets found: 2, Upload errors: 0, Uploaded 2  Immich read 100%, Assets found: 2, Upload errors: 0, Uploaded 2  
+
+Asset Tracking Report:
+=====================
+Total Assets:          2  (56.8 KB)
+  Processed:           2  (56.8 KB)
+  Discarded:           0  (0 B)
+  Errors:              0  (0 B)
+  Pending:             0  (0 B)
+
+
+Event Report:
+=============
+
+Discovery (Assets):
+  discovered image                   :       2  (56.8 KB)
+
+Discovery (Non-Assets):
+  discovered unknown file            :       1  (-)
+
+Asset Lifecycle (PROCESSED):
+  uploaded successfully              :       2  (56.8 KB)
+

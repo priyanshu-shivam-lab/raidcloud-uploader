@@ -1,0 +1,33 @@
+. _ _  _ _ . _|_     _  _ 
+|| | || | ||(_| | ─ (_)(_)
+            v 0.32.0 _)   
+
+Log file: date.log
+Immich read 100%, Assets found: 2, Upload errors: 0, Uploaded 1  Immich read 100%, Assets found: 2, Upload errors: 0, Uploaded 1  
+
+Asset Tracking Report:
+=====================
+Total Assets:          2  (43.9 KB)
+  Processed:           1  (21.9 KB)
+  Discarded:           0  (0 B)
+  Errors:              0  (0 B)
+  Pending:             1  (21.9 KB)
+
+⚠️  WARNING: 1 assets did not reach a final state!
+
+
+Event Report:
+=============
+
+Discovery (Assets):
+  discovered image                   :       2  (43.9 KB)
+
+Discovery (Non-Assets):
+
+Asset Lifecycle (PROCESSED):
+  uploaded successfully              :       1  (21.9 KB)
+  metadata updated                   :       1
+
+Asset Lifecycle (DISCARDED):
+  discarded filtered                 :       1  (21.9 KB)
+

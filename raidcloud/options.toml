@@ -1,0 +1,181 @@
+# The immich-go options under "Advanced", in the order the app shows them.
+#
+# default  what RaidCloud uses. Change it here, for everybody.
+# shown    false hides an option from customers. Our default still applies.
+# label    the text next to it.
+# choices  the values to choose from, when not all of immich-go's are wanted.
+# leaves_out = true  changing it can leave files out; the summary then says so.
+#
+# An option is only shown for the kind of upload immich-go has it for. What
+# is always the same, such as the server, is in command.py. Mistakes in this
+# file are found by tests/raidcloud/test_options.py.
+
+# ── How it uploads ──────────────────────────────
+
+[[option]]
+flag = "concurrent-tasks"
+label = "Files sent at the same time"
+default = 4 # The server converts two at a time: more would only wait.
+
+[[option]]
+flag = "on-errors"
+label = "Stop after this many errors"
+placeholder = "a number, stop or continue"
+default = "50" # One bad file does not end the upload, a full account does.
+
+# ── Which files ─────────────────────────────────
+
+[[option]]
+flag = "date-range"
+label = "Only from this time"
+placeholder = "2023, 2023-05 or 2023-01-01,2023-06-30"
+default = ""
+leaves_out = true
+
+[[option]]
+flag = "include-type"
+label = "Photos or videos"
+default = "all"
+leaves_out = true
+
+[[option]]
+flag = "include-extensions"
+label = "Only these file types"
+placeholder = ".jpg, .heic"
+default = ""
+leaves_out = true
+
+[[option]]
+flag = "exclude-extensions"
+label = "Not these file types"
+placeholder = ".gif, .png"
+default = ""
+leaves_out = true
+
+[[option]]
+flag = "ban-file"
+label = "Not files with these names, one per line"
+placeholder = "Screenshot*"
+default = ""
+leaves_out = true
+
+[[option]]
+flag = "recursive"
+label = "Include folders inside the folder"
+default = true
+leaves_out = true
+
+[[option]]
+flag = "from-album-name"
+label = "Only this Google Photos album"
+default = ""
+leaves_out = true
+
+[[option]]
+flag = "include-unmatched"
+label = "Include files without Google's data file"
+default = true
+leaves_out = true
+
+[[option]]
+flag = "include-archived"
+label = "Include archived photos"
+default = true
+leaves_out = true
+
+[[option]]
+flag = "include-partner"
+label = "Include photos your partner shared"
+default = true
+leaves_out = true
+
+[[option]]
+flag = "include-trashed"
+label = "Include photos from Google's trash"
+default = false
+
+# ── Albums ──────────────────────────────────────
+
+[[option]]
+flag = "sync-albums"
+label = "Make the same albums as in Google Photos"
+default = true
+
+[[option]]
+flag = "include-untitled-albums"
+label = "Include albums without a name"
+default = false
+
+[[option]]
+flag = "partner-shared-album"
+label = "Put your partner's photos in this album"
+default = ""
+
+[[option]]
+flag = "into-album"
+label = "Put everything in this album"
+default = ""
+
+# ── Tags ────────────────────────────────────────
+
+[[option]]
+flag = "tag"
+label = "Add these tags"
+placeholder = "holiday, family/reunion"
+default = ""
+
+[[option]]
+flag = "people-tag"
+label = "Tag photos with the people Google found"
+default = true
+
+[[option]]
+flag = "folder-as-tags"
+label = "Tag photos with their folders"
+default = false
+
+[[option]]
+flag = "takeout-tag"
+label = "Tag photos with the name of the Takeout"
+default = false
+
+[[option]]
+flag = "session-tag"
+label = "Tag photos with the time of this upload"
+default = false
+
+# ── Dates and photos that belong together ───────
+# immich-go's Keep... choices are left out: they do not upload the other file.
+
+[[option]]
+flag = "date-from-name"
+label = "Use the date in the file name if there is no other"
+default = true
+
+[[option]]
+flag = "ignore-sidecar-files"
+label = "Ignore .xmp files next to photos"
+default = false
+
+[[option]]
+flag = "manage-burst"
+label = "Burst photos"
+choices = ["NoStack", "Stack"]
+default = "NoStack"
+
+[[option]]
+flag = "manage-raw-jpeg"
+label = "RAW and JPEG of the same photo"
+choices = ["NoStack", "StackCoverRaw", "StackCoverJPG"]
+default = "NoStack"
+
+[[option]]
+flag = "manage-heic-jpeg"
+label = "HEIC and JPEG of the same photo"
+choices = ["NoStack", "StackCoverHeic", "StackCoverJPG"]
+default = "NoStack"
+
+[[option]]
+flag = "manage-epson-fastfoto"
+label = "Stack scans of an Epson FastFoto"
+default = false
